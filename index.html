@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Neon Grid</title>
+  <style>
+    body { background: #0f0f23; height: 100vh; display: flex; justify-content: center; align-items: center; margin: 0; }
+    .grid { display: grid; grid-template-columns: repeat(3, 100px); gap: 20px; }
+    .btn { width: 100px; height: 100px; background: transparent; border: 3px solid #00ff9d; color: #00ff9d; font-size: 1.5em; border-radius: 20px; cursor: pointer; box-shadow: 0 0 20px #00ff9d; transition: 0.3s; }
+    .btn:hover { background: #00ff9d; color: #0f0f23; box-shadow: 0 0 40px #00ff9d; }
+  </style>
+</head>
+<body>
+  <div class="grid">
+    <button class="btn">1</button>
+    <button class="btn">2</button>
+    <button class="btn">3</button>
+    <button class="btn">4</button>
+    <button class="btn">5</button>
+    <button class="btn">6</button>
+  </div>
+</body>
+</html>
